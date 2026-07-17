@@ -1,177 +1,66 @@
 <h1 align="center">Hi 👋, I'm Tarandeep Singh</h1>
-<h3 align="center">AI & Machine Learning Student | Full Stack Developer | Building AI-powered Sign Language Solutions</h3>
+<h3 align="center">AI & Machine Learning Student | Generative AI Enthusiast</h3>
+
+- 🌱 I’m currently learning **Generative AI, Agentic AI, Large Language Models (LLMs), and AI Agents**
+
+- 👯 I’m looking to collaborate on **Machine Learning, Generative AI, LLM, and AI-based Open Source Projects**
+
+- 💬 Ask me about **Python, NumPy, Pandas, Scikit-learn, FastAPI, Streamlit, LLMs, Machine Learning, and Data Analysis**
+
+- 📫 How to reach me **tarandeep4994@gmail.com**
 
 ---
 
-### 👨‍💻 About Me
-
-- 🎓 Pursuing **B.E. in Artificial Intelligence & Machine Learning**
-- 🔭 Currently working on **Sign-Link** – An AI-powered Sign Language Translation Platform
-- 🌱 Currently learning **Large Language Models (LLMs), Computer Vision, NLP, Deep Learning & Advanced PyTorch**
-- 🤖 Exploring **Sign Language Recognition, Transformers, mBART, MediaPipe, and AI Applications**
-- 👯 Looking to collaborate on **AI, Machine Learning, Computer Vision, and Full Stack Projects**
-- 💬 Ask me about **Python, Machine Learning, Deep Learning, React, Node.js, Express.js, FastAPI, MediaPipe, OpenCV, PyTorch, MongoDB, MySQL, Socket.IO, WebRTC, JWT**
-
----
-
-### 🚀 Current Project
-
-### Sign-Link
-An AI-powered communication platform that translates Sign Language into Text and Speech using Computer Vision, Deep Learning, NLP, and LLMs.
-
-**Tech Stack**
-- React.js
-- Tailwind CSS
-- Node.js
-- Express.js
-- FastAPI
-- MediaPipe
-- OpenCV
-- PyTorch
-- Transformers
-- mBART
-- Socket.IO
-- WebRTC
-- MySQL
-- JWT Authentication
-
----
-
-## 🛠 Languages
-
-<p align="left">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="45" height="45"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" width="45" height="45"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" width="45" height="45"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="45" height="45"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" width="45" height="45"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sqlite/sqlite-original.svg" width="45" height="45"/>
-</p>
-
----
-
-## 🎨 Frontend
-
-<p align="left">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" width="45" height="45"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" width="45" height="45"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" width="45" height="45"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tailwindcss/tailwindcss-original.svg" width="45" height="45"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-original.svg" width="45" height="45"/>
-</p>
-
----
-
-## ⚙ Backend
-
-<p align="left">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" width="45" height="45"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" width="45" height="45"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/fastapi/fastapi-original.svg" width="45" height="45"/>
-</p>
-
----
-
-## 🤖 AI / Machine Learning
-
-<p align="left">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="45"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pytorch/pytorch-original.svg" width="45"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tensorflow/tensorflow-original.svg" width="45"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/opencv/opencv-original.svg" width="45"/>
-</p>
-
-**Worked With**
-
-- NumPy
-- Pandas
-- Matplotlib
-- Seaborn
-- Plotly
-- Scikit-Learn
-- OpenCV
-- MediaPipe
-- PyTorch
-- Transformers
-- Hugging Face
-- mBART
-- LangChain
-- Groq LLM
-- DeepSeek
-- NLP
-- Computer Vision
-- Deep Learning
-
----
-
-## 🗄 Database
-
-<p align="left">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" width="45"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" width="45"/>
-</p>
-
----
-
-## ☁ Tools & Technologies
+<h3 align="left">Languages & Tools:</h3>
 
 <p align="left">
 
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" width="45"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" width="45"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" width="45"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" width="45"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" width="45"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/jupyter/jupyter-original.svg" width="45"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/googlecloud/googlecloud-original.svg" width="45"/>
+<a href="https://www.python.org/" target="_blank" rel="noreferrer">
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/>
+</a>
+
+<a href="https://isocpp.org/" target="_blank" rel="noreferrer">
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/>
+</a>
+
+<a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer">
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/>
+</a>
+
+<a href="https://numpy.org/" target="_blank" rel="noreferrer">
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/numpy/numpy-original.svg" alt="numpy" width="40" height="40"/>
+</a>
+
+<a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer">
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/>
+</a>
+
+<a href="https://matplotlib.org/" target="_blank" rel="noreferrer">
+<img src="https://upload.wikimedia.org/wikipedia/commons/8/84/Matplotlib_icon.svg" alt="matplotlib" width="40" height="40"/>
+</a>
+
+<a href="https://scikit-learn.org/" target="_blank" rel="noreferrer">
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/scikitlearn/scikitlearn-original.svg" alt="scikit-learn" width="40" height="40"/>
+</a>
+
+<a href="https://streamlit.io/" target="_blank" rel="noreferrer">
+<img src="https://streamlit.io/images/brand/streamlit-mark-color.svg" alt="streamlit" width="40" height="40"/>
+</a>
+
+<a href="https://fastapi.tiangolo.com/" target="_blank" rel="noreferrer">
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/fastapi/fastapi-original.svg" alt="fastapi" width="40" height="40"/>
+</a>
+
+<a href="https://huggingface.co/" target="_blank" rel="noreferrer">
+<img src="https://huggingface.co/front/assets/huggingface_logo-noborder.svg" alt="huggingface" width="40" height="40"/>
+</a>
+
+<a href="https://ollama.com/" target="_blank" rel="noreferrer">
+<img src="https://ollama.com/public/ollama.png" alt="ollama" width="40" height="40"/>
+</a>
+
+<a href="https://python.langchain.com/" target="_blank" rel="noreferrer">
+<img src="https://python.langchain.com/img/favicon.ico" alt="langchain" width="40" height="40"/>
+</a>
 
 </p>
-
----
-
-## 📚 Machine Learning Topics Covered
-
-- Linear Regression
-- Polynomial Regression
-- Ridge Regression
-- Lasso Regression
-- ElasticNet
-- GridSearchCV
-- Cross Validation
-- Feature Engineering
-- Feature Selection
-- Data Preprocessing
-- Data Cleaning
-- Data Visualization
-- Model Evaluation
-- Classification
-- Decision Trees
-- Support Vector Machines
-- Neural Networks
-- Transformers
-- Sequence-to-Sequence Learning
-- Computer Vision
-- Natural Language Processing
-
----
-
-## 📈 Currently Learning
-
-- Large Language Models (LLMs)
-- Advanced Transformers
-- Reinforcement Learning
-- RAG
-- Multimodal AI
-- Sign Language Translation
-- Distributed Training
-- CUDA Optimization
-
----
-
-### 📫 Reach Me
-
-📧 **tarandeep4994@gmail.com**
-
----
-
-⭐ Always excited to build impactful AI applications that solve real-world problems.
